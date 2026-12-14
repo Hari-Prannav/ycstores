@@ -1,0 +1,16 @@
+# Dependencies & build
+node_modules/
+.next/
+out/
+.tmp-next/
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.example
+
+# OS & logs
+.DS_Store
+*.log
+npm-debug.log*

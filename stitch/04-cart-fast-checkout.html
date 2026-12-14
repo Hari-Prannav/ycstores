@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100%;min-height:100%;margin:0;padding:0;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}#mobile-drawer{transition:transform 0.3s cubic-bezier(0.16,1,0.3,1),opacity 0.3s ease;}#drawer-backdrop{transition:opacity 0.3s ease;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"outline":"#88736a","on-secondary":"#ffffff","surface-container-low":"#f6f3ee","on-error":"#ffffff","on-surface":"#1c1c19","on-tertiary-fixed-variant":"#3d4a3a","surface":"#fcf9f4","error-container":"#ffdad6","secondary-fixed-dim":"#cdc5be","on-primary-fixed":"#360f00","on-secondary-fixed":"#1f1b16","on-background":"#1c1c19","on-tertiary-fixed":"#131e11","surface-dim":"#dcdad5","primary":"#94451f","on-surface-variant":"#55433c","error":"#ba1a1a","on-secondary-fixed-variant":"#4b4640","primary-container":"#b35d35","on-tertiary":"#ffffff","outline-variant":"#dbc1b8","tertiary-container":"#6b7866","on-primary":"#ffffff","tertiary":"#52604e","inverse-primary":"#ffb597","surface-container":"#f0ede9","secondary":"#635d57","secondary-fixed":"#eae1d9","surface-variant":"#e5e2dd","surface-tint":"#974722","surface-container-highest":"#e5e2dd","tertiary-fixed-dim":"#bccbb5","surface-bright":"#fcf9f4","on-primary-container":"#fffbff","surface-container-lowest":"#ffffff","secondary-container":"#eae1d9","primary-fixed-dim":"#ffb597","inverse-on-surface":"#f3f0eb","inverse-surface":"#31302d","on-primary-fixed-variant":"#79310c","on-tertiary-container":"#f7fff0","surface-container-high":"#ebe8e3","primary-fixed":"#ffdbcd","tertiary-fixed":"#d8e7d0","background":"#fcf9f4","on-secondary-container":"#69635d","on-error-container":"#93000a","whatsapp":"#25D366"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"gutter":"1rem","margin-lg":"2.5rem","space-lg":"1.5rem","space-xs":"0.25rem","margin-md":"1.5rem","space-md":"1rem","gutter-md":"1.5rem","space-xl":"2.5rem","margin":"1rem","space-sm":"0.5rem","gutter-lg":"2rem"},"fontFamily":{"headline-md":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"headline-lg-mobile":["Newsreader"],"body-md":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"display-lg-mobile":["Newsreader"],"body-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"display-lg":["Newsreader"],"headline-lg":["Newsreader"]},"fontSize":{"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"700"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.05em","fontWeight":"700"}],"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"-0.005em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"headline-lg-mobile":["26px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"500"}],"body-md":["14px",{"lineHeight":"22px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"display-lg-mobile":["34px",{"lineHeight":"40px","letterSpacing":"-0.015em","fontWeight":"500"}],"body-sm":["12px",{"lineHeight":"18px","fontWeight":"400"}],"body-lg":["16px",{"lineHeight":"26px","fontWeight":"400"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"500"}],"headline-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"500"}]}}}}</script></head><body class="bg-surface text-on-surface font-body-md text-body-md antialiased min-h-screen relative flex flex-col selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 inset-x-0 z-40 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.03)] pt-safe"><div class="h-16 px-4 flex items-center justify-between relative"><button aria-label="Open navigation menu" class="w-11 h-11 flex items-center justify-center text-on-surface hover:text-primary transition-colors focus:outline-none" onclick="document.getElementById('mobile-drawer').classList.remove('-translate-x-full');document.getElementById('drawer-backdrop').classList.remove('pointer-events-none','opacity-0');" type="button"><span class="material-symbols-outlined text-[26px]">menu</span></button><div class="flex flex-col items-center justify-center"><a class="flex items-center gap-1.5 focus:outline-none" data-path="products-home" href="#"><span class="font-headline-sm text-headline-sm tracking-[0.18em] uppercase text-on-surface font-bold">YCSTORES</span></a></div><div class="flex items-center justify-end"><a class="w-11 h-11 flex items-center justify-center relative text-on-surface hover:text-primary transition-colors focus:outline-none" data-path="shopping-cart" href="#"><span class="material-symbols-outlined text-[24px]">shopping_bag</span><span class="absolute top-2 right-2 min-w-[18px] h-[18px] px-1 bg-primary text-on-primary font-label-sm text-label-sm rounded-full flex items-center justify-center leading-none ring-2 ring-surface">2</span></a></div></div></header><div class="fixed inset-0 z-50 bg-inverse-surface/40 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300" id="drawer-backdrop" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full');this.classList.add('pointer-events-none','opacity-0');"></div><aside class="fixed top-0 bottom-0 left-0 w-[82vw] max-w-[320px] z-50 bg-surface-container-lowest shadow-[0_12px_32px_-4px_rgba(45,41,36,0.12)] -translate-x-full flex flex-col justify-between pt-safe pb-safe" id="mobile-drawer"><div class="flex flex-col"><div class="h-16 px-5 flex items-center justify-between"><span class="font-headline-sm text-headline-sm tracking-[0.14em] uppercase text-on-surface font-bold">YCSTORES</span><button aria-label="Close navigation menu" class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-on-surface" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full');document.getElementById('drawer-backdrop').classList.add('pointer-events-none','opacity-0');" type="button"><span class="material-symbols-outlined text-[24px]">close</span></button></div><nav class="flex flex-col px-4 py-space-md gap-space-xs" data-active-classes="bg-surface-container text-primary font-semibold"><a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface hover:bg-surface-container transition-colors font-label-lg text-label-lg" data-path="products-home" href="#" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full');document.getElementById('drawer-backdrop').classList.add('pointer-events-none','opacity-0');"><span class="material-symbols-outlined text-[20px] text-outline">category</span><span>Products / Home</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface hover:bg-surface-container transition-colors font-label-lg text-label-lg" data-path="specs-craftsmanship-guide" href="#" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full');document.getElementById('drawer-backdrop').classList.add('pointer-events-none','opacity-0');"><span class="material-symbols-outlined text-[20px] text-outline">carpenter</span><span>Specs &amp; Craftsmanship Guide</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface hover:bg-surface-container transition-colors font-label-lg text-label-lg" data-path="about-the-workshop" href="#" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full');document.getElementById('drawer-backdrop').classList.add('pointer-events-none','opacity-0');"><span class="material-symbols-outlined text-[20px] text-outline">handyman</span><span>About the Workshop</span></a><a class="flex items-center gap-3 px-4 py-3 rounded-lg text-on-surface hover:bg-surface-container transition-colors font-label-lg text-label-lg" data-path="contact-maker" href="#" onclick="document.getElementById('mobile-drawer').classList.add('-translate-x-full');document.getElementById('drawer-backdrop').classList.add('pointer-events-none','opacity-0');"><span class="material-symbols-outlined text-[20px] text-outline">chat</span><span>Contact Maker</span></a></nav></div><div class="p-space-md bg-surface-container-low mx-4 mb-4 rounded-xl flex flex-col gap-space-xs"><div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span><span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Handcrafted to Order</span></div><p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">Natural timber calisthenics equipment. 15-18 days dispatch time.</p><a class="font-label-md text-label-md text-primary pt-1 font-semibold flex items-center gap-1.5" href="tel:8660849273"><span class="material-symbols-outlined text-[16px]">call</span>+91 8660849273</a></div></aside><main class="flex flex-col relative w-full pt-16 bg-surface min-h-[calc(100vh-4rem)]"><div class="flex flex-col w-full pb-32">
+<!-- Micro Navigation Bar / Flow Indicator -->
+<section class="px-4 py-3 bg-surface flex items-center justify-between">
+<a class="inline-flex items-center gap-1.5 text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md py-1" data-path="products-home" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+<span>Continue Shopping</span>
+</a>
+<div class="flex items-center gap-1.5 bg-surface-container-high px-3 py-1 rounded-full text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-tertiary">lock</span>
+<span>Express Checkout</span>
+</div>
+</section>
+<!-- Editorial Bag Header -->
+<header class="px-4 pt-2 pb-4">
+<div class="flex items-baseline justify-between">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-medium">Your Workshop Bag</h1>
+<span class="font-label-md text-label-md text-secondary tracking-wide uppercase">1 Item</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Handcrafted to order at our timber woodshop in Karnataka.</p>
+</header>
+<div class="px-4 flex flex-col gap-5">
+<!-- Cart Item Card -->
+<article class="bg-surface-container-lowest rounded-xl p-4 shadow-sm relative overflow-hidden flex flex-col gap-3.5">
+<div class="flex gap-3.5 items-start">
+<!-- Thumbnail -->
+<div class="relative w-24 h-24 rounded-lg overflow-hidden bg-surface-container shrink-0">
+<img alt="Handcrafted Medium Wooden Parallettes in teak and beech wood" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9MunjVSIwudsXeRvXZ2Tqzn7AlPHma3tjCddPDTqCWfNHOa9_pKkNcs7GycuOuBEtw9NPZ6LxDmZPIQz1QF74MKRsqEYV_4VfuPj3Fgz3-SR3AH4UpoKjp_yTf-8swKt2Cgby6dwJjCFxcaGtCsos_Z-f-aFW9jtY3U7iwVb_eCR_OCooQdTAeo57gxd1mCOVz-stphmK4-DBvp0zhJvtv_H8ZYg0mMalQ-ldGKXKSqBKstgsNM0lzg"/>
+<span class="absolute bottom-1 left-1 bg-surface/90 text-on-surface font-label-sm text-label-sm px-1.5 py-0.5 rounded shadow-sm">50 cm</span>
+</div>
+<!-- Info & Pricing -->
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-start justify-between gap-2">
+<div>
+<span class="font-label-sm text-label-sm tracking-wider uppercase text-tertiary font-bold block">Artisan Calisthenics</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface truncate">Medium Wooden Parallettes</h2>
+</div>
+<button aria-label="Remove item" class="text-outline hover:text-error transition-colors p-0.5 shrink-0" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5 line-clamp-1">Heavy Solid Teak bases • Beech wood 38mm bar</p>
+<div class="flex items-center justify-between mt-3">
+<div class="flex items-baseline gap-1.5">
+<span class="font-headline-sm text-headline-sm text-primary font-bold">₹1,299</span>
+<span class="font-body-sm text-body-sm text-outline line-through">₹1,799</span>
+</div>
+<!-- Stepper -->
+<div class="flex items-center bg-surface-container rounded-lg p-0.5" id="cart-stepper">
+<button aria-label="Decrease quantity" class="w-7 h-7 flex items-center justify-center rounded-md bg-surface-container-lowest text-on-surface hover:text-primary active:scale-95 shadow-sm transition-all" onclick="updateQty(-1)" type="button">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="w-8 text-center font-label-lg text-label-lg text-on-surface font-semibold" id="qty-val">1</span>
+<button aria-label="Increase quantity" class="w-7 h-7 flex items-center justify-center rounded-md bg-surface-container-lowest text-on-surface hover:text-primary active:scale-95 shadow-sm transition-all" onclick="updateQty(1)" type="button">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Turn-to-Order Dispatch Note -->
+<div class="bg-surface-container-low rounded-lg p-2.5 flex items-center gap-2.5">
+<span class="relative flex h-2 w-2 shrink-0">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<strong class="font-semibold text-on-surface">15–18 days turned-to-order dispatch</strong> • Precision planed, oiled &amp; load-tested individually.
+        </p>
+</div>
+</article>
+<!-- Shipping Form Section -->
+<section class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-4">
+<div class="flex items-center justify-between pb-1">
+<div class="flex items-center gap-2">
+<span class="w-7 h-7 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-label-md flex items-center justify-center font-bold">1</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Shipping Address</h3>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-1 font-semibold">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span> Pan-India Free
+        </span>
+</div>
+<form class="flex flex-col gap-3" id="shipping-form" onsubmit="event.preventDefault();">
+<!-- Full Name -->
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface-variant" for="full-name">Recipient Full Name *</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-outline text-[18px]">person</span>
+<input class="w-full pl-9 pr-3 py-2.5 bg-surface-container-low rounded-lg text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary focus:outline-none transition-all placeholder:text-outline/70" id="full-name" placeholder="e.g. Vikramaditya Rao" required="" type="text"/>
+</div>
+</div>
+<!-- WhatsApp Number -->
+<div class="flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface-variant" for="whatsapp-phone">WhatsApp Number *</label>
+<span class="font-label-sm text-label-sm text-on-tertiary-fixed-variant">For dispatch video &amp; tracking</span>
+</div>
+<div class="relative flex items-center">
+<span class="absolute left-3 font-label-md text-label-md text-outline font-semibold">+91</span>
+<input class="w-full pl-12 pr-3 py-2.5 bg-surface-container-low rounded-lg text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary focus:outline-none transition-all placeholder:text-outline/70" id="whatsapp-phone" pattern="[0-9]{10}" placeholder="98765 43210" required="" type="tel"/>
+</div>
+</div>
+<!-- Pincode + City/State row -->
+<div class="grid grid-cols-2 gap-2.5">
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface-variant" for="pin-code">PIN Code *</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3 text-outline text-[18px]">pin_drop</span>
+<input class="w-full pl-9 pr-3 py-2.5 bg-surface-container-low rounded-lg text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary focus:outline-none transition-all placeholder:text-outline/70" id="pin-code" maxlength="6" oninput="autoDetectCity(this.value)" placeholder="560001" required="" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface-variant" for="city-state">City &amp; State *</label>
+<input class="w-full px-3 py-2.5 bg-surface-container-low rounded-lg text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary focus:outline-none transition-all placeholder:text-outline/70" id="city-state" placeholder="Bengaluru, KA" required="" type="text"/>
+</div>
+</div>
+<!-- Street Address -->
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface-variant" for="street-address">Flat / House No., Street &amp; Landmark *</label>
+<textarea class="w-full px-3 py-2 bg-surface-container-low rounded-lg text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:ring-2 focus:ring-primary focus:outline-none transition-all placeholder:text-outline/70 resize-none" id="street-address" placeholder="Flat 402, Pine Grove Apts, 4th Cross..." required="" rows="2"></textarea>
+</div>
+</form>
+</section>
+<!-- Payment Selection Section -->
+<section class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-3.5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-7 h-7 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-label-md flex items-center justify-center font-bold">2</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Payment Method</h3>
+</div>
+<span class="font-label-sm text-label-sm bg-tertiary-fixed text-on-tertiary-fixed font-semibold px-2 py-0.5 rounded-full">Encrypted</span>
+</div>
+<div class="flex flex-col gap-2.5">
+<!-- Option 1: Instant UPI / QR Code -->
+<label class="relative flex flex-col p-3.5 rounded-xl bg-surface-container-low cursor-pointer transition-all shadow-sm" id="label-upi">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<input checked="" class="w-4 h-4 text-primary accent-primary focus:ring-0" id="pay-upi" name="payment-method" onchange="togglePayment('upi')" type="radio" value="upi"/>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface font-bold block">Instant UPI / QR Code</span>
+<span class="font-body-sm text-body-sm text-tertiary font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> Zero extra fees • Priority bench routing
+                </span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed px-2 py-0.5 rounded font-bold uppercase tracking-wider">Fastest</span>
+</div>
+<!-- UPI Drawer details -->
+<div class="mt-3.5 pt-3 bg-surface-container-lowest rounded-lg p-3 flex flex-col gap-3" id="upi-details">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Verified Workshop VPAs</span>
+<span class="font-label-sm text-label-sm text-on-surface font-mono bg-surface-container px-2 py-0.5 rounded">ycstores@icici</span>
+</div>
+<!-- Fast UPI App Pills -->
+<div class="grid grid-cols-3 gap-2">
+<a class="flex flex-col items-center justify-center py-2 px-1 rounded-lg bg-surface-container hover:bg-secondary-fixed transition-colors text-center" href="upi://pay?pa=ycstores@icici&amp;pn=YCSTORES&amp;am=1299&amp;cu=INR">
+<span class="font-label-md text-label-md text-on-surface font-bold">GPay</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant text-[10px]">Instant</span>
+</a>
+<a class="flex flex-col items-center justify-center py-2 px-1 rounded-lg bg-surface-container hover:bg-secondary-fixed transition-colors text-center" href="upi://pay?pa=ycstores@icici&amp;pn=YCSTORES&amp;am=1299&amp;cu=INR">
+<span class="font-label-md text-label-md text-on-surface font-bold">PhonePe</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant text-[10px]">Direct App</span>
+</a>
+<a class="flex flex-col items-center justify-center py-2 px-1 rounded-lg bg-surface-container hover:bg-secondary-fixed transition-colors text-center" href="upi://pay?pa=yogcalisthenics@okhdfcbank&amp;pn=YCSTORES&amp;am=1299&amp;cu=INR">
+<span class="font-label-md text-label-md text-on-surface font-bold">Paytm / Any</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant text-[10px]">UPI Intent</span>
+</a>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant pt-1">
+<span class="font-body-sm text-body-sm">Alt VPA: <span class="font-mono text-on-surface">yogcalisthenics@okhdfcbank</span></span>
+<button class="font-label-sm text-label-sm text-primary font-bold inline-flex items-center gap-0.5" onclick="navigator.clipboard.writeText('ycstores@icici'); alert('VPA copied to clipboard!');" type="button">
+<span class="material-symbols-outlined text-[14px]">content_copy</span> Copy
+              </button>
+</div>
+</div>
+</label>
+<!-- Option 2: Cash On Delivery -->
+<label class="relative flex flex-col p-3.5 rounded-xl bg-surface-container-low cursor-pointer transition-all shadow-sm" id="label-cod">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<input class="w-4 h-4 text-primary accent-primary focus:ring-0" id="pay-cod" name="payment-method" onchange="togglePayment('cod')" type="radio" value="cod"/>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface font-bold block">Cash on Delivery (COD)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Pay when delivered by courier agent</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary bg-surface-container px-2 py-0.5 rounded font-mono">+₹75</span>
+</div>
+<div class="hidden mt-3 pt-2 bg-surface-container-lowest rounded-lg p-2.5" id="cod-details">
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              A nominal ₹75 verification handling fee is added to COD shipments to protect made-to-order timber cutting.
+            </p>
+</div>
+</label>
+</div>
+</section>
+<!-- Cost Breakdown Card -->
+<section class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex flex-col gap-2.5">
+<h4 class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-bold">Order Summary</h4>
+<div class="flex justify-between items-center text-on-surface-variant font-body-md text-body-md">
+<span>Medium Parallettes (Pair × <span id="summary-qty">1</span>)</span>
+<span class="text-on-surface font-medium" id="summary-subtotal">₹1,299</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant font-body-md text-body-md">
+<span>Artisanal Packing &amp; Box</span>
+<span class="text-tertiary font-semibold uppercase tracking-wider text-label-sm">Free</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant font-body-md text-body-md">
+<span>Standard Insured Courier</span>
+<span class="text-tertiary font-semibold uppercase tracking-wider text-label-sm">Free</span>
+</div>
+<div class="hidden justify-between items-center text-on-surface-variant font-body-md text-body-md" id="cod-fee-row">
+<span>COD Handling Surcharge</span>
+<span class="text-on-surface font-medium">₹75</span>
+</div>
+<div class="h-px bg-surface-container my-1"></div>
+<div class="flex justify-between items-baseline pt-1">
+<div>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">Total Amount</span>
+<span class="block font-body-sm text-body-sm text-outline">All taxes included</span>
+</div>
+<span class="font-headline-md text-headline-md text-primary font-bold" id="summary-total">₹1,299</span>
+</div>
+</section>
+<!-- Workshop Guarantee / Craftsmanship Stamp -->
+<section class="bg-surface-container-high rounded-xl p-4 flex items-center gap-3.5">
+<div class="w-12 h-12 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+</div>
+<div>
+<h5 class="font-label-lg text-label-lg text-on-surface font-bold">The YCSTORES Promise</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+          Each parallette pair is hand-sanded with organic beeswax finishing, guaranteed against joint wobble, and weight-rated to 180kg.
+        </p>
+</div>
+</section>
+<!-- Support Callout -->
+<section class="text-center pt-1 pb-4 flex flex-col items-center gap-1.5">
+<a class="inline-flex items-center gap-2 text-tertiary hover:text-primary font-label-md text-label-md font-semibold" href="https://wa.me/918660849273?text=Hi%20YCSTORES%2C%20I%20am%20at%20checkout%20and%20have%20a%20question%20about%20the%20Medium%20Parallettes." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">chat</span>
+<span>Need a custom grip size or grip oil advice? Chat with the Maker</span>
+</a>
+<span class="font-label-sm text-label-sm text-outline">Direct phone / WhatsApp: +91 8660849273</span>
+</section>
+</div>
+<!-- Persistent Sticky Conversion Bar -->
+<div class="fixed bottom-0 inset-x-0 z-40 bg-surface/95 backdrop-blur-xl shadow-[0_-8px_24px_rgba(45,41,36,0.08)] pb-safe">
+<div class="max-w-lg mx-auto px-4 py-3 flex items-center justify-between gap-3">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Total Payable</span>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md text-on-surface font-bold" id="bottom-bar-price">₹1,299</span>
+<span class="font-label-sm text-label-sm text-tertiary font-bold" id="bottom-bar-badge">• Free Ship</span>
+</div>
+</div>
+<button class="flex-1 max-w-[240px] h-12 bg-on-surface hover:bg-primary active:scale-[0.98] text-surface font-label-lg text-label-lg rounded-xl flex items-center justify-center gap-2 transition-all shadow-md" onclick="submitCheckout()" type="button">
+<span class="material-symbols-outlined text-[18px]">verified_user</span>
+<span id="cta-button-text">Pay ₹1,299 via UPI</span>
+</button>
+</div>
+<!-- Micro Security Strip -->
+<div class="bg-surface-container px-4 py-1 flex items-center justify-center gap-3">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-tertiary">lock</span>
+        256-bit Encrypted Checkout
+      </span>
+<span class="text-outline">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px] text-tertiary">inventory_2</span>
+        Woodshop Direct
+      </span>
+</div>
+</div>
+</div>
+<script>
+  let basePrice = 1299;
+  let currentQty = 1;
+  let paymentMethod = 'upi';
+
+  function updateQty(change) {
+    const newQty = currentQty + change;
+    if (newQty >= 1 && newQty <= 10) {
+      currentQty = newQty;
+      document.getElementById('qty-val').innerText = currentQty;
+      document.getElementById('summary-qty').innerText = currentQty;
+      recalculateTotals();
+    }
+  }
+
+  function togglePayment(method) {
+    paymentMethod = method;
+    const upiDetails = document.getElementById('upi-details');
+    const codDetails = document.getElementById('cod-details');
+    const codRow = document.getElementById('cod-fee-row');
+    const labelUpi = document.getElementById('label-upi');
+    const labelCod = document.getElementById('label-cod');
+
+    if (method === 'upi') {
+      upiDetails.classList.remove('hidden');
+      codDetails.classList.add('hidden');
+      codRow.classList.add('hidden');
+      codRow.classList.remove('flex');
+      labelUpi.classList.add('bg-surface-container-low');
+      labelCod.classList.remove('bg-surface-container-low');
+    } else {
+      upiDetails.classList.add('hidden');
+      codDetails.classList.remove('hidden');
+      codRow.classList.remove('hidden');
+      codRow.classList.add('flex');
+      labelCod.classList.add('bg-surface-container-low');
+      labelUpi.classList.remove('bg-surface-container-low');
+    }
+    recalculateTotals();
+  }
+
+  function recalculateTotals() {
+    const subtotal = basePrice * currentQty;
+    const codSurcharge = (paymentMethod === 'cod') ? 75 : 0;
+    const grandTotal = subtotal + codSurcharge;
+
+    const formattedSub = '₹' + subtotal.toLocaleString('en-IN');
+    const formattedTotal = '₹' + grandTotal.toLocaleString('en-IN');
+
+    document.getElementById('summary-subtotal').innerText = formattedSub;
+    document.getElementById('summary-total').innerText = formattedTotal;
+    document.getElementById('bottom-bar-price').innerText = formattedTotal;
+
+    const ctaBtn = document.getElementById('cta-button-text');
+    if (paymentMethod === 'upi') {
+      ctaBtn.innerText = 'Pay ' + formattedTotal + ' via UPI';
+    } else {
+      ctaBtn.innerText = 'Confirm Order (' + formattedTotal + ')';
+    }
+  }
+
+  function autoDetectCity(pin) {
+    const cityInput = document.getElementById('city-state');
+    if (pin.length === 6) {
+      if (pin.startsWith('56')) {
+        cityInput.value = 'Bengaluru, Karnataka';
+      } else if (pin.startsWith('40')) {
+        cityInput.value = 'Mumbai, Maharashtra';
+      } else if (pin.startsWith('11')) {
+        cityInput.value = 'New Delhi, Delhi';
+      } else if (pin.startsWith('60')) {
+        cityInput.value = 'Chennai, Tamil Nadu';
+      } else if (pin.startsWith('50')) {
+        cityInput.value = 'Hyderabad, Telangana';
+      }
+    }
+  }
+
+  function submitCheckout() {
+    const name = document.getElementById('full-name').value.trim();
+    const phone = document.getElementById('whatsapp-phone').value.trim();
+    const pin = document.getElementById('pin-code').value.trim();
+    const address = document.getElementById('street-address').value.trim();
+
+    if (!name || !phone || !pin || !address) {
+      alert('Please fill in your recipient name, WhatsApp number, and delivery address before proceeding.');
+      document.getElementById('shipping-form').scrollIntoView({ behavior: 'smooth' });
+      return;
+    }
+
+    if (paymentMethod === 'upi') {
+      const grandTotal = (basePrice * currentQty);
+      const upiUrl = 'upi://pay?pa=ycstores@icici&pn=YCSTORES&am=' + grandTotal + '&cu=INR&tn=Order%20for%20' + encodeURIComponent(name);
+      window.location.href = upiUrl;
+    } else {
+      const codTotal = (basePrice * currentQty) + 75;
+      const msg = 'Order confirmed for COD! Total payable at doorstep: ₹' + codTotal.toLocaleString('en-IN') + '. You will receive a WhatsApp confirmation shortly from +91 8660849273.';
+      alert(msg);
+    }
+  }
+</script></main><aside class="fixed bottom-6 right-6 z-40"><a aria-label="Chat with the Maker on WhatsApp" class="w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-[0_12px_32px_-4px_rgba(45,41,36,0.24)] hover:brightness-105 active:scale-95 transition-all focus:outline-none ring-4 ring-surface" href="https://wa.me/918660849273?text=Hello%20YCSTORES%2C%20I%20have%20an%20inquiry%20regarding%20handcrafted%20parallettes." rel="noopener noreferrer" target="_blank"><svg class="w-7 h-7 fill-current" viewbox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"></path></svg></a></aside></body></html>

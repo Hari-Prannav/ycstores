@@ -1,0 +1,126 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum PaymentMethod {
+  UPI
+  UPI_MANUAL
+  COD
+}
+
+enum PaymentStatus {
+  PENDING
+  PENDING_UPI_VERIFICATION
+  PAID
+  COD_PENDING
+  FAILED
+  REFUNDED
+}
+
+enum OrderStatus {
+  PENDING
+  CONFIRMED
+  CRAFTING
+  SHIPPED
+  DELIVERED
+  CANCELLED
+}
+
+model Product {
+  id              String           @id @default(cuid())
+  slug            String           @unique
+  name            String
+  tagline         String
+  description     String
+  woodBase        String           @default("Teak wood")
+  woodHandle      String           @default("Beech wood")
+  finish          String           @default("Natural wood")
+  loadLimitKg     Int              @default(100)
+  dispatchDaysMin Int              @default(15)
+  dispatchDaysMax Int              @default(18)
+  images          String[]
+  isActive        Boolean          @default(true)
+  createdAt       DateTime         @default(now())
+  updatedAt       DateTime         @updatedAt
+  variants        ProductVariant[]
+  reviews         Review[]
+}
+
+model ProductVariant {
+  id             String      @id @default(cuid())
+  productId      String
+  product        Product     @relation(fields: [productId], references: [id], onDelete: Cascade)
+  sku            String      @unique
+  label          String
+  lengthCm       Float
+  widthCm        Float
+  heightCm       Float
+  gripDiameterCm Float
+  priceInr       Int
+  stockQty       Int         @default(0)
+  isMadeToOrder  Boolean     @default(true)
+  weightGrams    Int?
+  boxLengthCm    Float?
+  boxWidthCm     Float?
+  boxHeightCm    Float?
+  orderItems     OrderItem[]
+}
+
+model Order {
+  id                String        @id @default(cuid())
+  orderNumber       String        @unique
+  customerName      String
+  phone             String
+  email             String?
+  addressLine       String
+  pincode           String
+  city              String
+  state             String
+  paymentMethod     PaymentMethod
+  paymentStatus     PaymentStatus @default(PENDING)
+  orderStatus       OrderStatus   @default(PENDING)
+  subtotalInr       Int
+  shippingInr       Int
+  codFeeInr         Int           @default(0)
+  totalInr          Int
+  upiTransactionRef String?
+  razorpayOrderId   String?       @unique
+  razorpayPaymentId String?
+  awbCode           String?
+  courierName       String?
+  createdAt         DateTime      @default(now())
+  updatedAt         DateTime      @updatedAt
+  items             OrderItem[]
+
+  @@index([orderNumber])
+  @@index([phone])
+}
+
+model OrderItem {
+  id           String         @id @default(cuid())
+  orderId      String
+  order        Order          @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  variantId    String
+  variant      ProductVariant @relation(fields: [variantId], references: [id])
+  productName  String
+  variantLabel String
+  unitPriceInr Int
+  quantity     Int
+}
+
+model Review {
+  id         String   @id @default(cuid())
+  productId  String
+  product    Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+  authorName String
+  rating     Int
+  comment    String
+  isVerified Boolean  @default(false)
+  isApproved Boolean  @default(false)
+  createdAt  DateTime @default(now())
+}
